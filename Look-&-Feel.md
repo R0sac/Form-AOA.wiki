@@ -21,6 +21,6 @@
 
 # Font
 
-La font escollida per a tot el proyecte es: **Poppins**
+La font escollida per a tot el projecte es: **Poppins**
 
 ![image](https://user-images.githubusercontent.com/113364365/212361015-05c3cb77-240d-4902-b93a-352bea758df9.png)
