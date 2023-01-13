@@ -1,4 +1,4 @@
-# Colors de la pàgina
+# Colors
 ## Paleta de colors
 
 ![image](https://user-images.githubusercontent.com/113364365/212351060-1776aebd-b527-4bfc-86cf-e4ef766813db.png)
