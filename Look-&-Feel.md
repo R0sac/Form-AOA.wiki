@@ -19,7 +19,7 @@
 
 #F50101 - #1DF53D - #F5EB32 - #676976
 
-# #Font
+# Font
 
 La font escollida per a tot el proyecte es: **Poppins**
 
