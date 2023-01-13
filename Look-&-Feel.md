@@ -18,3 +18,9 @@
 ![image](https://user-images.githubusercontent.com/113364365/212350529-e1d45dad-3b76-4ce0-9fba-0db9e80d3121.png)
 
 #F50101 - #1DF53D - #F5EB32 - #676976
+
+#Font
+
+La font escollida per a tot el proyecte es: **Poppins**
+
+![image](https://user-images.githubusercontent.com/113364365/212361015-05c3cb77-240d-4902-b93a-352bea758df9.png)
